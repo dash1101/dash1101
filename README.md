@@ -1,10 +1,27 @@
-## 🤠 Howdy-howdy!
-### Whoami?
-I’m a high school student @ MHS w/ a passion for tech. My interests are **cybersecurity**, **software development**, **hardware tinkering**, and the intersection of these fields. Oh and don't forget racing. Thats a huge one.
-### My weird hobby projects
-- 🚀 One of my proudest projects is **RPCortex**, a CLI/TUI OS that I developed to run on the **RP2 Family** and most **ESP32** based microcontrollers. It is very feature packed and under development quite often. More info on it [here.](https://github.com/dash1101/RPCortex)
+Hi lol
+---
 
-- 🎥 Another pretty cool project of mine is a combined effort of me and [@JustAyden](https://github.com/JustAyden) called YTDL-UI which is a YT-DLP based GUI for the web that allows you to download videos and playlists from many social media platforms all locally run on your own hardware with no tracking what-so-ever.
+### 🛠️ Featured Projects
 
-- 🎵 Lastly for now, I created a music widget [here](https://github.com/dash1101/musicUI), and it is a highly configurable easy to use music widget that aims for simplicity and looks for showing you what media is currently playing on your Windows PC. 
-##### **🏎️ fun-fact time!** I love watching races (Formula 1/2, Indycar, Nascar, etc.), karting, and sim-racing in RaceRoom / BeamNG!
+* **[RPCortex](https://github.com/dash1101/RPCortex)** — A lightweight CLI/TUI operating environment feature packed for **RP2-series** and **ESP32** microcontrollers, built for low-level execution, modular control, and giving you a practical OS for your $5 MCU.
+* **[Nova D Series](https://github.com/dash1101/NovaLabs)** — Custom built multi-purpose cyber-security tool similar to that of the Flipper Zero, but built from off the shelf parts for a third the price by you running RPCortex.
+* **[Duplitron](https://github.com/dash1101/Duplitron)** — High-performance, hash-based duplicate file identification and storage optimization application for Windows.
+* **[Nova](https://github.com/dash1101/Nova)** — Server / homelab stats application built to provide an easy remote to control your server from anywhere at anytime from the comfort of your phone, or watch, or computer, or smart tv web browser. Anything with a web browser for the most part.
+* **[YTDL-UI](https://github.com/dash1101/YTDL-UI)** — Self-hosted web interface for `yt-dlp` media management with zero telemetry or external tracking *(with [@JustAyden](https://github.com/JustAyden))*.
+* **[musicUI](https://github.com/dash1101/musicUI)** — A beautiful, lightweight Windows widget providing real-time system media display.
+
+---
+
+### 💻 Focus & Tools
+
+* **Firmware & Embedded:** C++, C, MicroPython, Microcontroller Architectures, Hardware Prototyping
+* **Desktop & Web:** C#, .NET, WinUI 3, Python, Web Frontends
+* **Infrastructure:** Debian, Administration, Containerization
+
+---
+
+### 🏎️ Outside of GitHub
+
+* **Motorsports:** Formula 1, WEC, IMSA, IndyCar, IGTWC & GTW, and more
+* **Sim Racing & Karting:** RaceRoom, BeamNG, and go-karts
+* **Photography:** Sony DSC-RX100 VII & Samsung S26 Ultra
