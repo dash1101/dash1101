@@ -3,12 +3,25 @@ Hi lol
 
 ### 🛠️ Featured Projects
 
-* **[RPCortex](https://github.com/dash1101/RPCortex)** — A lightweight CLI/TUI operating environment feature packed for **RP2-series** and **ESP32** microcontrollers, built for low-level execution, modular control, and giving you a practical OS for your $5 MCU.
-* **[Nova D Series](https://github.com/dash1101/NovaLabs)** — Custom built multi-purpose cyber-security tool similar to that of the Flipper Zero, but built from off the shelf parts for a third the price by you running RPCortex.
-* **[Duplitron](https://github.com/dash1101/Duplitron)** — High-performance, hash-based duplicate file identification and storage optimization application for Windows.
-* **[Nova](https://github.com/dash1101/Nova)** — Server / homelab stats application built to provide an easy remote to control your server from anywhere at anytime from the comfort of your phone, or watch, or computer, or smart tv web browser. Anything with a web browser for the most part.
-* **[YTDL-UI](https://github.com/dash1101/YTDL-UI)** — Self-hosted web interface for `yt-dlp` media management with zero telemetry or external tracking *(with [@JustAyden](https://github.com/JustAyden))*.
-* **[musicUI](https://github.com/dash1101/musicUI)** — A beautiful, lightweight Windows widget providing real-time system media display.
+#### <img src="assets/icons/orbit.svg" width="22" height="22" align="top" alt=""> [Orbit](https://github.com/dash1101/orbit) &nbsp;<a href="https://github.com/dash1101/orbit"><img src="https://img.shields.io/badge/dash1101%2Forbit-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/orbit on GitHub" align="top"></a>
+A hub for most of the desktop apps I've built over the years: one app that installs **Nova** and **YTM Starcast**, with a settings panel that gives you more control over them.
+
+#### <img src="assets/icons/nova.svg" width="22" height="22" align="top" alt=""> [Nova](https://github.com/dash1101/Nova) &nbsp;<a href="https://github.com/dash1101/Nova"><img src="https://img.shields.io/badge/dash1101%2FNova-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/Nova on GitHub" align="top"></a>
+A remote for your server or homelab: live stats and full control from anywhere, on your phone, watch, computer or smart TV. Pretty much anything with a web browser.
+
+#### <img src="assets/icons/ytm-starcast.svg" width="22" height="22" align="top" alt=""> [YTM Starcast](https://github.com/dash1101/ytm-starcast) &nbsp;<a href="https://github.com/dash1101/ytm-starcast"><img src="https://img.shields.io/badge/dash1101%2Fytm--starcast-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/ytm-starcast on GitHub" align="top"></a>
+Everything YouTube Music: a remote for YouTube Music on your PC, a local Android player based on NewPipe with word-by-word lyrics and synced YouTube comments, a refinement project for the native desktop client, and a Discord status showing what you're listening to.
+
+#### <img src="assets/icons/rpcortex.svg" width="22" height="22" align="top" alt=""> [RPCortex](https://github.com/dash1101/RPCortex) &nbsp;<a href="https://github.com/dash1101/RPCortex"><img src="https://img.shields.io/badge/dash1101%2FRPCortex-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/RPCortex on GitHub" align="top"></a>
+A lightweight CLI/TUI operating environment for **RP2-series** and **ESP32** microcontrollers. Built for low-level execution and modular control, it gives your $5 MCU a practical OS.
+
+#### <img src="assets/icons/novalabs.svg" width="22" height="22" align="top" alt=""> [Nova D Series](https://github.com/dash1101/NovaLabs) &nbsp;<a href="https://github.com/dash1101/NovaLabs"><img src="https://img.shields.io/badge/dash1101%2FNovaLabs-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/NovaLabs on GitHub" align="top"></a>
+A multi-purpose cybersecurity tool in the spirit of the Flipper Zero, built by you from off-the-shelf parts for about a third of the price, running RPCortex.
+
+**Also**
+
+* **[YTDL-UI](https://github.com/JustAyden/YTDL-UI)** &nbsp;<a href="https://github.com/JustAyden/YTDL-UI"><img src="https://img.shields.io/badge/JustAyden%2FYTDL--UI-181717?style=flat-square&logo=github&logoColor=white" alt="JustAyden/YTDL-UI on GitHub" align="top"></a><br>A self-hosted web interface for `yt-dlp` media management, with zero telemetry or tracking *(with [@JustAyden](https://github.com/JustAyden))*.
+* **[Duplitron](https://github.com/dash1101/Duplitron)** &nbsp;<a href="https://github.com/dash1101/Duplitron"><img src="https://img.shields.io/badge/dash1101%2FDuplitron-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/Duplitron on GitHub" align="top"></a><br>Fast, hash-based duplicate file finder and storage optimizer for Windows.
 
 ---
 
