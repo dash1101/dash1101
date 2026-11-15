@@ -1,4 +1,13 @@
-Hi lol
+<h3 align="center">Hi lol 👋</h3>
+
+<p align="center">
+  I build things for homelabs, microcontrollers and the desktop — mostly because I wanted them to exist.
+</p>
+
+<p align="center">
+  <a href="https://github.com/dash1101?tab=repositories"><img src="https://img.shields.io/badge/all%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
+</p>
+
 ---
 
 ### 🛠️ Featured Projects
@@ -18,18 +27,27 @@ A lightweight CLI/TUI operating environment for **RP2-series** and **ESP32** mic
 #### <img src="assets/icons/novalabs.svg" width="22" height="22" align="top" alt=""> [Nova D Series](https://github.com/dash1101/NovaLabs) &nbsp;<a href="https://github.com/dash1101/NovaLabs"><img src="https://img.shields.io/badge/dash1101%2FNovaLabs-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/NovaLabs on GitHub" align="top"></a>
 A multi-purpose cybersecurity tool in the spirit of the Flipper Zero, built by you from off-the-shelf parts for about a third of the price, running RPCortex.
 
-**Also**
+#### <img src="assets/icons/ytdl-ui.svg" width="22" height="22" align="top" alt=""> [YTDL-UI](https://github.com/JustAyden/YTDL-UI) &nbsp;<a href="https://github.com/JustAyden/YTDL-UI"><img src="https://img.shields.io/badge/JustAyden%2FYTDL--UI-181717?style=flat-square&logo=github&logoColor=white" alt="JustAyden/YTDL-UI on GitHub" align="top"></a>
+A self-hosted web interface for `yt-dlp` media management, with zero telemetry or tracking *(with [@JustAyden](https://github.com/JustAyden))*.
 
-* <img src="assets/icons/ytdl-ui.svg" width="18" height="18" align="top" alt=""> **[YTDL-UI](https://github.com/JustAyden/YTDL-UI)** &nbsp;<a href="https://github.com/JustAyden/YTDL-UI"><img src="https://img.shields.io/badge/JustAyden%2FYTDL--UI-181717?style=flat-square&logo=github&logoColor=white" alt="JustAyden/YTDL-UI on GitHub" align="top"></a><br>A self-hosted web interface for `yt-dlp` media management, with zero telemetry or tracking *(with [@JustAyden](https://github.com/JustAyden))*.
-* <img src="assets/icons/xmas-tui.png" width="18" height="18" align="top" alt=""> **[xmas-tui](https://github.com/dash1101/xmas-tui)** &nbsp;<a href="https://github.com/dash1101/xmas-tui"><img src="https://img.shields.io/badge/dash1101%2Fxmas--tui-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/xmas-tui on GitHub" align="top"></a><br>A cozy, glowing Christmas village in a terminal UI, running as an interactive live desktop wallpaper on Linux and Windows.
+#### <img src="assets/icons/xmas-tui.png" width="22" height="22" align="top" alt=""> [xmas-tui](https://github.com/dash1101/xmas-tui) &nbsp;<a href="https://github.com/dash1101/xmas-tui"><img src="https://img.shields.io/badge/dash1101%2Fxmas--tui-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/xmas-tui on GitHub" align="top"></a>
+A cozy, glowing Christmas village in a terminal UI, running as an interactive live desktop wallpaper on Linux and Windows.
 
 ---
 
 ### 💻 Focus & Tools
 
-* **Firmware & Embedded:** C++, C, MicroPython, Microcontroller Architectures, Hardware Prototyping
-* **Desktop & Web:** C#, .NET, WinUI 3, Python, Web Frontends
-* **Infrastructure:** Debian, Administration, Containerization
+**Firmware & Embedded**<br>
+<img src="https://img.shields.io/badge/C%2B%2B-181717?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/C-181717?style=flat-square&logo=c&logoColor=white" alt="C"> <img src="https://img.shields.io/badge/MicroPython-181717?style=flat-square&logo=micropython&logoColor=white" alt="MicroPython"> <img src="https://img.shields.io/badge/RP2040-181717?style=flat-square&logo=raspberrypi&logoColor=white" alt="RP2040"> <img src="https://img.shields.io/badge/ESP32-181717?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"><br>
+<sub>plus microcontroller architectures, hardware prototyping</sub>
+
+**Desktop & Web**<br>
+<img src="https://img.shields.io/badge/C%23-181717?style=flat-square&logo=.net&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/.NET-181717?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/WinUI%203-181717?style=flat-square&logo=windows11&logoColor=white" alt="WinUI 3"> <img src="https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Kotlin-181717?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Rust-181717?style=flat-square&logo=rust&logoColor=white" alt="Rust"><br>
+<sub>plus web frontends</sub>
+
+**Infrastructure**<br>
+<img src="https://img.shields.io/badge/Debian-181717?style=flat-square&logo=debian&logoColor=white" alt="Debian"> <img src="https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white" alt="Linux"><br>
+<sub>plus administration, containerization</sub>
 
 ---
 
