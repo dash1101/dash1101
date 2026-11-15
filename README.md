@@ -20,8 +20,8 @@ A multi-purpose cybersecurity tool in the spirit of the Flipper Zero, built by y
 
 **Also**
 
-* **[YTDL-UI](https://github.com/JustAyden/YTDL-UI)** &nbsp;<a href="https://github.com/JustAyden/YTDL-UI"><img src="https://img.shields.io/badge/JustAyden%2FYTDL--UI-181717?style=flat-square&logo=github&logoColor=white" alt="JustAyden/YTDL-UI on GitHub" align="top"></a><br>A self-hosted web interface for `yt-dlp` media management, with zero telemetry or tracking *(with [@JustAyden](https://github.com/JustAyden))*.
-* **[Duplitron](https://github.com/dash1101/Duplitron)** &nbsp;<a href="https://github.com/dash1101/Duplitron"><img src="https://img.shields.io/badge/dash1101%2FDuplitron-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/Duplitron on GitHub" align="top"></a><br>Fast, hash-based duplicate file finder and storage optimizer for Windows.
+* <img src="assets/icons/ytdl-ui.svg" width="18" height="18" align="top" alt=""> **[YTDL-UI](https://github.com/JustAyden/YTDL-UI)** &nbsp;<a href="https://github.com/JustAyden/YTDL-UI"><img src="https://img.shields.io/badge/JustAyden%2FYTDL--UI-181717?style=flat-square&logo=github&logoColor=white" alt="JustAyden/YTDL-UI on GitHub" align="top"></a><br>A self-hosted web interface for `yt-dlp` media management, with zero telemetry or tracking *(with [@JustAyden](https://github.com/JustAyden))*.
+* <img src="assets/icons/xmas-tui.png" width="18" height="18" align="top" alt=""> **[xmas-tui](https://github.com/dash1101/xmas-tui)** &nbsp;<a href="https://github.com/dash1101/xmas-tui"><img src="https://img.shields.io/badge/dash1101%2Fxmas--tui-181717?style=flat-square&logo=github&logoColor=white" alt="dash1101/xmas-tui on GitHub" align="top"></a><br>A cozy, glowing Christmas village in a terminal UI, running as an interactive live desktop wallpaper on Linux and Windows.
 
 ---
 
